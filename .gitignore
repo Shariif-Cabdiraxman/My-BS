@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.tanstack/
+.svelte-kit/
+package-EliteBook.json
+package-lock-EliteBook.json
