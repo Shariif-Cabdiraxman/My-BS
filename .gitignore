@@ -7,3 +7,6 @@ dist/
 .svelte-kit/
 package-EliteBook.json
 package-lock-EliteBook.json
+
+.vercel/
+/My-BS-main/

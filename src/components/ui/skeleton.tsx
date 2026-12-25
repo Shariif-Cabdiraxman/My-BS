@@ -1,14 +1,14 @@
-import * as React from "react";
-import { cn } from "@/lib/utils";
+import { cn } from "cn"
 
-function Skeleton({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {
+function Skeleton({ className, ...props }: React.ComponentProps<"div">) {
   return (
     <div
-      className={cn("skeleton-shimmer rounded-full", className)}
+      data-slot="skeleton"
+      className={cn("skeleton-shimmer rounded-md", className)}
       aria-hidden="true"
       {...props}
     />
-  );
+  )
 }
 
 export function DashboardSkeleton() {
@@ -126,4 +126,4 @@ export function TableSkeleton({ rows = 6 }: { rows?: number }) {
   );
 }
 
-export { Skeleton };
+export { Skeleton }
